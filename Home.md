@@ -8,6 +8,8 @@
 
 * that can be replaced by any similar content)
 
+# Published benchmarks
+
 ## fastp
 
 Aim: evaluate the benefit of using more threads when filtering paired reads with [fastp](https://github.com/OpenGene/fastp)
