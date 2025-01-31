@@ -13,3 +13,7 @@
 ## fastp
 
 Aim: evaluate the benefit of using more threads when filtering paired reads with [fastp](https://github.com/OpenGene/fastp)
+
+## Nvidia Clara Parabricks on GPU
+
+Aim: evaluate the benefit of using GPU power for variant analysis with [parabricks deepvariant](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/clara/containers/clara-parabricks-deepvariant)
